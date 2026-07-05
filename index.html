@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoCalc Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <h1>📐 GeoCalc Pro</h1>
+        <p>Calculadora de Áreas, Perímetros y Volúmenes</p>
+    </div>
+
+    <nav>
+        <a href="#" data-seccion="inicio">Inicio</a>
+        <a href="#" data-seccion="introduccion">Introducción</a>
+        <a href="#" data-seccion="figuras">Figuras</a>
+        <a href="#" data-seccion="solidos">Sólidos</a>
+        <a href="#" data-seccion="algoritmo">Algoritmo</a>
+        <a href="#" data-seccion="irregular">Irregular</a>
+        <a href="#" data-seccion="conclusiones">Conclusiones</a>
+    </nav>
+
+</header>
+
+<main>
+
+<section id="inicio" class="pantalla activa">
+
+    <div class="hero">
+
+        <h2>Bienvenido a GeoCalc Pro</h2>
+
+        <p>
+            GeoCalc Pro es una aplicación web desarrollada como solución a la evidencia
+            <strong>GA2-240201528-AA4-EV01</strong> del SENA. Su propósito es facilitar el
+            cálculo del área y perímetro de diferentes figuras planas, así como el volumen
+            de sólidos regulares, mediante el uso de fórmulas matemáticas y algoritmos.
+        </p>
+
+        <p>
+            Además de realizar los cálculos, la aplicación explica las fórmulas empleadas,
+            muestra el procedimiento paso a paso y presenta información básica sobre cada
+            figura y sólido geométrico, convirtiéndose en una herramienta de apoyo para el
+            aprendizaje de la geometría.
+        </p>
+
+        <button class="btn" id="btnComenzar">Comenzar</button>
+
+    </div>
+
+    <div class="opciones">
+
+        <article class="tarjeta" id="irFiguras">
+            <h3>📏 Figuras Planas</h3>
+            <p>
+                Consulta las principales figuras geométricas, conoce sus propiedades y calcula
+                de forma automática su área y perímetro.
+            </p>
+        </article>
+
+        <article class="tarjeta" id="irSolidos">
+            <h3>🧊 Sólidos Regulares</h3>
+            <p>
+                Explora los sólidos geométricos más utilizados y calcula su volumen utilizando
+                las fórmulas correspondientes.
+            </p>
+        </article>
+
+        <article class="tarjeta" id="irAlgoritmo">
+            <h3>🧠 Algoritmo</h3>
+            <p>
+                Conoce el algoritmo utilizado por la aplicación y comprende el proceso lógico
+                que sigue para obtener cada resultado.
+            </p>
+        </article>
+
+        <article class="tarjeta" id="irIrregular">
+            <h3>🌊 Sólido Irregular</h3>
+            <p>
+                Descubre cómo calcular el volumen de un sólido irregular mediante el principio
+                de Arquímedes y el método del desplazamiento del agua.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<section id="introduccion" class="pantalla">
+    <h2>Introducción</h2>
+    <p class="descripcion">
+        La geometría es una rama de las matemáticas que estudia las formas, dimensiones y propiedades
+        de las figuras y los cuerpos geométricos. En diferentes ámbitos como la ingeniería, la
+        arquitectura, la informática y la construcción, es necesario calcular áreas, perímetros y
+        volúmenes para resolver problemas de manera precisa.
+    </p>
+
+    <p class="descripcion">
+        GeoCalc Pro reúne estos conceptos en una sola aplicación interactiva, permitiendo comprender
+        las fórmulas utilizadas y obtener resultados de forma rápida y organizada.
+    </p>
+
+    <div class="conceptos">
+
+        <article class="panel">
+            <h3>📐 ¿Qué es el área?</h3>
+            <p>
+                El área representa la cantidad de superficie que ocupa una figura plana. Se expresa
+                en unidades cuadradas como cm², m² o km² y se calcula mediante fórmulas específicas
+                para cada figura geométrica.
+            </p>
+
+        </article>
+
+        <article class="panel">
+            <h3>📏 ¿Qué es el perímetro?</h3>
+            <p>
+                El perímetro corresponde a la suma de todos los lados de una figura plana. Este valor
+                permite conocer la longitud total del contorno de una figura y se expresa en unidades
+                lineales como centímetros o metros.
+            </p>
+
+        </article>
+
+        <article class="panel">
+            <h3>🧊 ¿Qué es el volumen?</h3>
+            <p>
+                El volumen mide el espacio que ocupa un cuerpo tridimensional. Su resultado se expresa
+                en unidades cúbicas como cm³, m³ o litros, dependiendo del contexto en el que se utilice.
+            </p>
+        </article>
+
+        <article class="panel">
+            <h3>🎯 Objetivo de GeoCalc Pro</h3>
+            <p>
+                Desarrollar una aplicación web que facilite el cálculo del área, perímetro y volumen
+                de diferentes figuras geométricas mediante algoritmos, mostrando las fórmulas utilizadas
+                y el procedimiento realizado para cada operación.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<section id="figuras" class="pantalla">
+
+    <h2>Figuras Planas</h2>
+
+    <p class="descripcion">
+        En esta sección podrás calcular el área y el perímetro de cinco figuras geométricas:
+        cuadrado, rectángulo, triángulo, rombo y trapecio. Selecciona una figura, ingresa
+        los datos solicitados y la aplicación mostrará el resultado junto con el procedimiento
+        utilizado para obtenerlo.
+    </p>
+
+    <div class="calculadora">
+
+        <div class="panel">
+
+            <h3>Selecciona una figura</h3>
+
+            <select class="selector" id="figura">
+
+                <option value="">Seleccione...</option>
+                <option value="cuadrado">Cuadrado</option>
+                <option value="rectangulo">Rectángulo</option>
+                <option value="triangulo">Triángulo</option>
+                <option value="rombo">Rombo</option>
+                <option value="trapecio">Trapecio</option>
+
+            </select>
+
+            <div id="imagenFigura"></div>
+            
+            <div id="informacionFigura"></div>
+
+        </div>
+
+        <div class="panel">
+            <h3>Datos</h3>
+            <div id="datosFigura"></div>
+            <button class="btn" id="calcularFigura">
+                Calcular
+            </button>
+            <div id="resultadoFigura"></div>
+            <div id="procedimientoFigura"></div>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="solidos" class="pantalla">
+    <h2>Sólidos Regulares</h2>
+    <p class="descripcion">
+        Los sólidos geométricos son cuerpos tridimensionales que poseen largo, ancho y altura. En esta sección podrás calcular el volumen de cinco sólidos regulares: cubo, cilindro, cono, esfera y prisma rectangular. Selecciona el sólido deseado, ingresa las medidas solicitadas y observa el procedimiento utilizado para obtener el resultado.
+    </p>
+    <div class="calculadora">
+        <div class="panel">
+            <h3>Selecciona un sólido</h3>
+            <select class="selector" id="solido">
+                <option value="">Seleccione...</option>
+                <option value="cubo">Cubo</option>
+                <option value="cilindro">Cilindro</option>
+                <option value="cono">Cono</option>
+                <option value="esfera">Esfera</option>
+                <option value="prisma">Prisma Rectangular</option>
+            </select>
+
+            <div id="imagenSolido"></div>
+
+            <div id="informacionSolido"></div>
+        </div>
+
+        <div class="panel">
+            <h3>Datos</h3>
+            <div id="datosSolido"></div>
+            <button class="btn" id="calcularSolido">
+                Calcular
+            </button>
+
+            <div id="resultadoSolido"></div>
+
+            <div id="procedimientoSolido"></div>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="algoritmo" class="pantalla">
+    <h2>Algoritmo de Funcionamiento</h2>
+    <p class="descripcion">
+        GeoCalc Pro utiliza un algoritmo implementado en JavaScript para automatizar el cálculo
+        del área, perímetro y volumen de diferentes figuras geométricas. El programa recibe la
+        información ingresada por el usuario, verifica que los datos sean válidos, aplica la
+        fórmula correspondiente según la figura o sólido seleccionado y finalmente presenta el
+        resultado acompañado del procedimiento realizado.
+    </p>
+
+    <div class="algoritmo-contenedor">
+        <div class="panel">
+            <h3>Proceso de funcionamiento</h3>
+            <div class="flujo">
+                <div class="paso">Inicio</div>
+                <div class="flecha">↓</div>
+                <div class="paso">Seleccionar una figura o sólido</div>
+                <div class="flecha">↓</div>
+                <div class="paso">Ingresar las medidas</div>
+                <div class="flecha">↓</div>
+                <div class="paso">Validar los datos ingresados</div>
+                <div class="flecha">↓</div>
+                <div class="paso">Aplicar la fórmula correspondiente</div>
+                <div class="flecha">↓</div>
+                <div class="paso">Calcular el resultado</div>
+                <div class="flecha">↓</div>
+                <div class="paso">Mostrar el procedimiento</div>
+                <div class="flecha">↓</div>
+                <div class="paso">Presentar el resultado final</div>
+            </div>
+
+        </div>
+
+        <div class="panel">
+            <h3>Funcionamiento de la aplicación</h3>
+            
+            <p>
+                La lógica de GeoCalc Pro fue desarrollada en JavaScript para automatizar los cálculos
+                geométricos. Cuando el usuario selecciona una figura o un sólido, la aplicación
+                identifica la opción elegida y genera únicamente los campos necesarios para ingresar
+                las medidas correspondientes.
+            </p>
+
+            <p>
+                Después de recibir la información, el sistema verifica que los datos sean válidos,
+                aplica la fórmula matemática adecuada, realiza el cálculo y presenta tanto el
+                procedimiento como el resultado final. De esta manera, el usuario puede comprender
+                cómo se obtuvo cada respuesta y no solamente visualizar el valor calculado.
+            </p>
+
+</div>
+
+</section>
+
+<section id="irregular" class="pantalla">
+    <h2>Cálculo del Volumen de un Sólido Irregular</h2>
+    <p class="descripcion">
+        A diferencia de los sólidos regulares, un sólido irregular no posee una fórmula matemática específica para calcular su volumen debido a su forma. Por esta razón, se utiliza el método del desplazamiento del agua, basado en el principio de Arquímedes.
+    </p>
+    <div class="contenido-irregular">
+        <div class="panel">
+            <h3>¿Qué es el principio de Arquímedes?</h3>
+            <p>
+                Este principio establece que todo cuerpo sumergido total o parcialmente en un líquido desplaza una cantidad de fluido equivalente a su propio volumen. Gracias a este fenómeno es posible determinar el volumen de objetos con formas irregulares de manera sencilla y precisa.
+            </p>
+        </div>
+
+        <div class="panel">
+            <h3>Procedimiento</h3>
+            <ol>
+                <li>Llenar una probeta o recipiente graduado con agua.</li>
+                <li>Registrar el volumen inicial del agua.</li>
+                <li>Introducir completamente el sólido irregular.</li>
+                <li>Registrar el nuevo volumen del agua.</li>
+                <li>Restar ambos valores para obtener el volumen del objeto.</li>
+            </ol>
+        </div>
+
+        <div class="panel">
+            <h3>Ejemplo</h3>
+            <p><strong>Volumen inicial:</strong> 250 mL</p>
+            <p><strong>Volumen final:</strong> 315 mL</p>
+            <p><strong>Volumen del sólido:</strong> 315 − 250 = <strong>65 mL</strong></p>
+            <p>
+                Como 1 mL equivale a 1 cm³, el volumen del sólido también puede expresarse como <strong>65 cm³</strong>.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="conclusiones" class="pantalla">
+    <h2>Conclusiones</h2>
+    <p class="descripcion">
+        El desarrollo de GeoCalc Pro permitió integrar conceptos matemáticos y de programación para crear una aplicación interactiva capaz de calcular áreas, perímetros y volúmenes de diferentes figuras geométricas. Además, se fortalecieron habilidades relacionadas con el análisis de problemas, el diseño de algoritmos y el desarrollo de aplicaciones web.
+    </p>
+
+    <div class="conclusiones">
+
+        <article class="panel">
+            <h3>📌 Aplicación de conocimientos</h3>
+            <p>
+                Se aplicaron fórmulas geométricas para resolver cálculos de manera automática, demostrando cómo la programación facilita la solución de problemas matemáticos.
+            </p>
+        </article>
+
+        <article class="panel">
+            <h3>💻 Desarrollo web</h3>
+            <p>
+                La aplicación fue desarrollada utilizando HTML para la estructura, CSS para el diseño visual y JavaScript para implementar la lógica de funcionamiento y los cálculos.
+            </p>
+        </article>
+
+        <article class="panel">
+            <h3>🎯 Resultado obtenido</h3>
+            <p>
+                GeoCalc Pro ofrece una herramienta educativa que permite comprender las fórmulas utilizadas, visualizar el procedimiento realizado y obtener resultados de forma rápida, organizada e interactiva.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+    <p><strong>GeoCalc Pro</strong></p>
+    <span> | </span>
+    <p>Evidencia GA2-240201528-AA4-EV01</p>
+    <span> | </span>
+    <p>Análisis y Desarrollo de Software (ADSO) • SENA</p>
+    <span> | </span>
+    <p>Desarrollado por Harold Hernández Jiménez © 2026</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

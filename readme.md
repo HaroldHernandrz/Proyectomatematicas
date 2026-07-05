@@ -109,17 +109,15 @@ Finalmente, la aplicación presenta las conclusiones obtenidas durante el desarr
 
 ## Pantalla de inicio
 
-> Inserte aquí la captura de la pantalla principal de la aplicación.
 
-![Inicio](capturas/inicio.png)
+![Inicio](/img/inicio.png)
 
 ---
 
 ## Ejemplo de cálculo
 
-> Inserte aquí una captura mostrando el cálculo de una figura o un sólido.
 
-![Ejemplo](capturas/ejemplo.png)
+![Ejemplo](/img/ejemplo.png)
 
 ---
 
